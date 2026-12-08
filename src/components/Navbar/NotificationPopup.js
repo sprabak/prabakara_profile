@@ -31,37 +31,37 @@ const NotificationPopup = ({ closePopup }) => {
     };
 
     // Handle form submission
-    const handleSubmit = (event) => {
-        event.preventDefault();
+    // const handleSubmit = (event) => {
+    //     event.preventDefault();
     
-        if (!recipient || !message) {
-            setFormError('Both fields are required!');
-            return;
-        }
+    //     if (!recipient || !message) {
+    //         setFormError('Both fields are required!');
+    //         return;
+    //     }
     
-        // Replace with your EmailJS info
-        const serviceID = 'service_4iyi0pa';
-        const templateID = 'your_template_id';
-        const userID = 'your_user_id'; // OR public key
+    //     // Replace with your EmailJS info
+    //     const serviceID = 'service_4iyi0pa';
+    //     const templateID = 'your_template_id';
+    //     const userID = 'your_user_id'; // OR public key
     
-        const templateParams = {
-            recipient,
-            message,
-            to_email: 'prabagandhi20@gmail.com' // Optional if already set in template
-        };
+    //     const templateParams = {
+    //         recipient,
+    //         message,
+    //         to_email: 'prabagandhi20@gmail.com' // Optional if already set in template
+    //     };
     
-        emailjs.send(serviceID, templateID, templateParams, userID)
-            .then((response) => {
-                console.log('SUCCESS!', response.status, response.text);
-                setIsSubmitted(true);
-                setRecipient('');
-                setMessage('');
-                setFormError('');
-            }, (err) => {
-                console.error('FAILED...', err);
-                setFormError('Failed to send message. Please try again.');
-            });
-    };
+    //     emailjs.send(serviceID, templateID, templateParams, userID)
+    //         .then((response) => {
+    //             console.log('SUCCESS!', response.status, response.text);
+    //             setIsSubmitted(true);
+    //             setRecipient('');
+    //             setMessage('');
+    //             setFormError('');
+    //         }, (err) => {
+    //             console.error('FAILED...', err);
+    //             setFormError('Failed to send message. Please try again.');
+    //         });
+    // };
     
 
     return (
@@ -93,7 +93,7 @@ const NotificationPopup = ({ closePopup }) => {
                             <p>Thank you for your message!</p>
                         </div>
                     ) : (
-                        <form onSubmit={handleSubmit}>
+                        <form >
                             <div className="mb-3">
                                 <label htmlFor="recipient-name" className="block text-sm text-gray-600 dark:text-gray-300">
                                     Your Name:

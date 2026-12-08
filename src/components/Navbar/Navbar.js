@@ -6,6 +6,7 @@ import { faBars, faTimes, faBell } from '@fortawesome/free-solid-svg-icons';
 import DarkModeToggle from './DarkModeToggle';
 import NotificationPopup from './NotificationPopup';
 
+
 const Navbar = ({ isDark, toggleDark }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
