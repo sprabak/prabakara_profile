@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/prabakara_profile/static/css/main.d8f88732.css",
+    "main.js": "/prabakara_profile/static/js/main.b8f3692a.js",
+    "index.html": "/prabakara_profile/index.html",
+    "main.d8f88732.css.map": "/prabakara_profile/static/css/main.d8f88732.css.map",
+    "main.b8f3692a.js.map": "/prabakara_profile/static/js/main.b8f3692a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d8f88732.css",
+    "static/js/main.b8f3692a.js"
+  ]
+}
