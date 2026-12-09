@@ -5,12 +5,11 @@ import ParticlesBackground from './ParticlesBackground';
 import { Link } from 'react-scroll';
 
 const Hero = () => {
-  const images = [
-    '/build/images/img3.jpg',
-    '/build/images/img2.jpg',
-    '/build/images/img1.jpg',
-
-  ];
+const images = [
+  `${process.env.PUBLIC_URL}/images/img3.jpg`,
+  `${process.env.PUBLIC_URL}/images/img2.jpg`,
+  `${process.env.PUBLIC_URL}/images/img1.jpg`,
+];
 
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
