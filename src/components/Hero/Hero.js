@@ -6,9 +6,9 @@ import { Link } from 'react-scroll';
 
 const Hero = () => {
   const images = [
-    '/images/img3.jpg',
-    '/images/img2.jpg',
-    '/images/img1.jpg',
+    '/build/images/img3.jpg',
+    '/build/images/img2.jpg',
+    '/build/images/img1.jpg',
 
   ];
 
